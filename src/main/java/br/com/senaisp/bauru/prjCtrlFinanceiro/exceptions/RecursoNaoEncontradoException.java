@@ -1,6 +1,5 @@
 package br.com.senaisp.bauru.prjCtrlFinanceiro.exceptions;
 
-
 public class RecursoNaoEncontradoException extends RuntimeException {
     /**
 	 * 
@@ -11,4 +10,3 @@ public class RecursoNaoEncontradoException extends RuntimeException {
         super(mensagem);
     }
 }
-

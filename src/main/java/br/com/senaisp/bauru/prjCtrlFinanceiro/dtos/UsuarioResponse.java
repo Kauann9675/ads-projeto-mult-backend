@@ -9,4 +9,3 @@ public record UsuarioResponse(
     Perfil perfil,
     Boolean ativo
 ) {}
-

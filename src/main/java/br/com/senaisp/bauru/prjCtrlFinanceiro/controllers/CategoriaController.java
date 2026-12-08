@@ -24,7 +24,7 @@ public class CategoriaController {
 
     public CategoriaController(CategoriaService service) {
         this.service = service;
-    }		
+    }
 
     @GetMapping
     public List<Categoria> listar() {

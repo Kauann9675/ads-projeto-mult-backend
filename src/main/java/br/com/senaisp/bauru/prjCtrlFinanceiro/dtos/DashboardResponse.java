@@ -7,3 +7,4 @@ public record DashboardResponse(
     BigDecimal totalDespesas,
     BigDecimal saldo
 ) {}
+

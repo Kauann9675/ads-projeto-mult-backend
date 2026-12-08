@@ -13,9 +13,10 @@ public interface LancamentoRepository extends JpaRepository<Lancamento, Long> {
     Optional<Lancamento> findByIdAndUsuarioId(Long id, Long usuarioId);
 
     List<Lancamento>
-    	findByUsuarioIdAndDataLancamentoBetween(
-    		Long usuarioId,
-    		LocalDate inicio,
-   			LocalDate fim
+    findByUsuarioIdAndDataLancamentoBetween(
+    	Long usuarioId,
+    	LocalDate inicio,
+    	LocalDate fim
 );
+
 }

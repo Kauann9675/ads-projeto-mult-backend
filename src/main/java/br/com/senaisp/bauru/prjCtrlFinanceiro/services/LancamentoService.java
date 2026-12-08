@@ -18,47 +18,6 @@ import br.com.senaisp.bauru.prjCtrlFinanceiro.repositories.UsuarioRepository;
 
 @Service
 public class LancamentoService {
-<<<<<<< HEAD
-	
-	    private final LancamentoRepository repository;
-
-	    public LancamentoService(LancamentoRepository repository) {
-	        this.repository = repository;
-	    }
-
-	    public List<Lancamento> listar() {
-	        return repository.findAll();
-	    }
-
-	    public Lancamento salvar(Lancamento lancamento) {
-	        return repository.save(lancamento);
-	    }
-	    
-	    public Lancamento buscarPorId(Long id) {
-	        return repository.findById(id).orElse(null);
-	    }
-	    
-	    public Lancamento atualizar(Long id, Lancamento lancamento) {
-	    	Lancamento lancamentoBanco = repository.findById(id).orElse(null);
-	        if (lancamentoBanco == null) {
-	            return null;
-	        }
-	        lancamentoBanco.setValor(lancamento.getValor());
-	        lancamentoBanco.setDataLancamento(lancamento.getDataLancamento());
-	        lancamentoBanco.setCategoria(lancamento.getCategoria());
-	        lancamentoBanco.setUsuario(lancamento.getUsuario());
-	        return repository.save(lancamentoBanco);
-	    }
-
-	    public boolean excluir(Long id) {
-	        if (!repository.existsById(id)) {
-	            return false;
-	        }
-	        repository.deleteById(id);
-	        return true;
-	    }
-	}
-=======
     private final LancamentoRepository lancamentos;
     private final UsuarioRepository usuarios;
     private final CategoriaRepository categorias;
@@ -152,4 +111,3 @@ public class LancamentoService {
             l.getUsuario().getId());
     }
 }
->>>>>>> dde97f3 (Prepara aplicacao para deploy com Docker)

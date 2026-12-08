@@ -13,7 +13,6 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
-
 @Entity
 @Table(name = "lancamentos")
 public class Lancamento {
@@ -29,7 +28,7 @@ public class Lancamento {
  
     @Column(name = "data_lancamento", nullable = false)
     private LocalDate dataLancamento;
-    
+ 
     @Column(length = 500)
     private String observacao;
  
@@ -41,9 +40,7 @@ public class Lancamento {
     @JoinColumn(name = "categoria_id", nullable = false)
     private Categoria categoria;
     // Construtor vazio, getters e setters
-    public Lancamento() {
-    	
-    }
+    public Lancamento() {}
 	public String getDescricao() {
 		return descricao;
 	}
@@ -83,4 +80,6 @@ public class Lancamento {
 	public Long getId() {
 		return id;
 	}
-}
+    
+ }
+     
